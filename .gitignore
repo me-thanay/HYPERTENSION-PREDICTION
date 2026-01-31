@@ -1,0 +1,26 @@
+# Environment and secrets – do not commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (frontend)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

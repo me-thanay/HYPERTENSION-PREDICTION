@@ -1,0 +1,7 @@
+Gender,Age,History,Patient,TakeMedication,Severity,BreathShortness,VisualChanges,NoseBleeding,Whendiagnoused,Systolic,Diastolic,ControlledDiet,Stages,SubmittedAt
+Male,18-34,No,Yes,Yes,Mild,Yes,Yes,No,1 - 5 Years,111 - 120,81 - 90,Yes,HYPERTENSION (Stage-2),2026-01-31T05:05:15.818395
+Male,18-34,No,Yes,Yes,Mild,Yes,Yes,No,1 - 5 Years,111 - 120,81 - 90,Yes,HYPERTENSION (Stage-2),2026-01-31T05:05:37.679343
+Male,18-34,No,Yes,Yes,Mild,Yes,Yes,No,1 - 5 Years,111 - 120,81 - 90,Yes,HYPERTENSION (Stage-2),2026-01-31T05:08:34.225741
+Female,18-34,Yes,Yes,No,Mild,Yes,Yes,No,<1 Year,121-130,81 - 90,Yes,HYPERTENSION (Stage-2),2026-01-31T05:09:11.760958
+Female,18-34,Yes,Yes,No,Mild,Yes,Yes,No,<1 Year,121-130,81 - 90,Yes,HYPERTENSION (Stage-2),2026-01-31T05:09:12.781906
+Female,35-50,Yes,Yes,Yes,Mild,Yes,No,Yes,1 - 5 Years,111 - 120,81 - 90,Yes,HYPERTENSION (Stage-2),2026-01-31T05:20:46.801825
