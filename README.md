@@ -45,6 +45,19 @@ Open **`notebooks/hypertension_prediction_full_pipeline.ipynb`** and run all cel
 
 Then run the Flask app: `python app.py`.
 
+## Google Sign-In and MongoDB Atlas
+
+- **Google Sign-In:** The app uses Google Identity Services (GSI). Set `GOOGLE_CLIENT_ID` in the project `.env` (same value for backend token verification). In the frontend, copy `frontend/.env.example` to `frontend/.env.local` and set `VITE_GOOGLE_CLIENT_ID` to the same client ID so the “Sign in with Google” button works.
+- **MongoDB Atlas:** User data (after Google sign-in) is stored in MongoDB Atlas.
+  1. Create a free cluster at [https://cloud.mongodb.com](https://cloud.mongodb.com).
+  2. Create a database user (Database Access → Add New Database User) and note username/password.
+  3. In Network Access, allow your IP (or `0.0.0.0/0` for dev only).
+  4. Get the connection string: Clusters → Connect → “Drivers” → copy the URI (e.g. `mongodb+srv://USER:PASSWORD@CLUSTER.mongodb.net/`).
+  5. In the project root `.env`, set:
+     - `MONGODB_URI=mongodb+srv://USER:PASSWORD@CLUSTER.mongodb.net/`
+     - Optionally `MONGODB_DB_NAME=hypertension_app` (default).
+  The app uses the `users` collection; documents include `google_id`, `email`, `name`, `picture`, `last_login`, `created_at`, `updated_at`.
+
 ## React frontend (main page hero)
 
 The **main page** can be the React hero component instead of the Flask form.
@@ -54,8 +67,9 @@ The **main page** can be the React hero component instead of the Flask form.
   ```bash
   cd frontend
   npm install
+  cp .env.example .env.local
   npm run dev
   ```
-  Open the URL shown (e.g. http://localhost:5173). The hero is the main page content.
+  Open the URL shown (e.g. http://localhost:5173). The hero is the main page content. Sign in with Google appears in the header when `VITE_GOOGLE_CLIENT_ID` is set.
 - **Build:** `npm run build` → output in `frontend/dist/`.
 - See **`frontend/README.md`** for shadcn setup and component paths.

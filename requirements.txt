@@ -1,4 +1,6 @@
 flask
+flask-cors
+requests
 pandas
 numpy
 matplotlib
@@ -6,4 +8,6 @@ seaborn
 scikit-learn
 joblib
 google-genai
+google-auth
 python-dotenv
+pymongo
